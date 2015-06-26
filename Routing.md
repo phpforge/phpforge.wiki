@@ -3,37 +3,37 @@
 Routing works by creating a routemap based on module hierarchy their methods methods.
 
 The following would have routemaps for /main/help
-`use Forge\Application\Module;
-class Main extends Module {
-  public function Help() {
 
-  }
-}`
+    use Forge\Application\Module;
+    class Main extends Module {
+      public function Help() {
+
+      }
+    }
 
 URL /main/help/key1/value1/key2/value2 for the above will generate the below request
 
 Anything beyond the routemap is split up into key/value pairs
 
-`Forge\Application\Request Object
-(
-    [route:protected] => Forge\Application\Route Object
-        (
-            [class:protected] => Main
-            [method:protected] => Help
-            [urls:protected] => Array
-                (
-                    [0] => /main/help
-                )
+    Forge\Application\Request Object
+    (
+        [route:protected] => Forge\Application\Route Object
+            (
+                [class:protected] => Main
+                [method:protected] => Help
+                [urls:protected] => Array
+                    (
+                        [0] => /main/help
+                    )
 
-            [module:protected] => 
-        )
+                [module:protected] => 
+            )
 
-    [url:protected] => /main/help/key1/value1/key2/value2
-    [routeUrl:protected] => /main/help
-    [params:protected] => Array
-        (
-            [key1] => value1
-            [key2] => value2
-        )
-
-)`
+        [url:protected] => /main/help/key1/value1/key2/value2
+        [routeUrl:protected] => /main/help
+        [params:protected] => Array
+            (
+                [key1] => value1
+                [key2] => value2
+            )
+    )
