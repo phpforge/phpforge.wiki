@@ -10,8 +10,9 @@ Modules and their methods relate to this routemap.
 
 The following would have a routemap for /help/me/test
 
+    namespace Help;
     use Forge\Application\Module;
-    class Help\Me extends Module {
+    class Me extends Module {
         public function Test() {
         }
     }
