@@ -1,6 +1,6 @@
 ## Routing
 
-Routing works by creating a routemap based on module hierarchy their methods methods.
+Routing works by creating a routemap based on module hierarchy and their methods.
 
 The following would have routemaps for /main/help
 
@@ -11,7 +11,7 @@ The following would have routemaps for /main/help
       }
     }
 
-URL /main/help/key1/value1/key2/value2 for the above will generate the below request
+URL /main/help/key1/value1/key2/value2 for the above will generate the below request which includes the matching route and module
 
 Anything beyond the routemap is split up into key/value pairs
 
