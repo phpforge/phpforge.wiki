@@ -1,3 +1,29 @@
+## Events
+
+Application events will be triggered to the requested module
+
+All event methods precede with /^event/
+
+The first character after event must be an uppercase, followed by all lower case, Example:
+
+    public function hookInit() {
+
+    }
+
+List of application events
+
+* init
+* request
+* route
+* preMethod
+* postMethod
+* preView
+* postView
+* preLayout
+* postLayout
+* preRender
+* postRender
+
 ## Custom Events
 
 Modules have the flexibility to interact with each other using hook functions
