@@ -4,7 +4,7 @@ Application events will be triggered to the requested module
 
 All event methods precede with /^event/
 
-The first character after event must be an uppercase, followed by all lower case, Example:
+The first character after event must be an uppercase, Example:
 
     public function hookInit() {
 
