@@ -34,9 +34,9 @@ The route contains additional information about the matching route, including th
 		[theme:protected] => Forge\Application\Theme Object
 			(
 				[name:protected] => heroic
-				[dir:protected] => /var/www/sites/devforge.io/web/themes/heroic
-				[url:protected] => http://www.devforge.io/themes/heroic
-				[layout:protected] => /var/www/sites/devforge.io/web/themes/heroic/layout.phtml
+				[dir:protected] => /var/www/html/themes/heroic
+				[url:protected] => http://www.devforge.org/themes/heroic
+				[layout:protected] => /var/www/html/themes/heroic/layout.phtml
 			)
 
 		[url:protected] => /
