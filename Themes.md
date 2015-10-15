@@ -7,36 +7,37 @@ The layout inherits the following:
 * $config - Full configuration from the application
 * $request - The current request which includes the route and module
 * $application - The full application (list of all modules, all routes)
-* $view - Current rendered view
-* $menus - array of menu's inherited from hook function menu
-* $themeDir - Theme directory
-* $themeUrl - Theme url
-* $headers - Array of string to be applied to the header
-* $footers - Array of string to be applied to the footer
+* $content - Current rendered view (the body)
+* $theme - Theme
 
 Please note the $request contains the current route
 
 The route contains additional information about the matching route, including the module, it's method and any key value pairs from the url
 
-    Forge\Application\Request Object
-    (
-        [route:protected] => Forge\Application\Route Object
-            (
-                [class:protected] => Main
-                [method:protected] => Main
-                [urls:protected] => Array
-                    (
-                        [0] => /
-                        [1] => /main
-                        [2] => /main/main
-                    )
-                [module:protected] => 
-            )
-        [url:protected] => /main/key1/value1/key2/value2
-        [routeUrl:protected] => /main
-        [params:protected] => Array
-            (
-                [key1] => value1
-                [key2] => value2
-            )
-    )
+	Forge\Application\Request Object
+	(
+		[route:protected] => Forge\Application\Route Object
+			(
+				[class:protected] => Main
+				[method:protected] => main
+				[urls:protected] => Array
+					(
+						[0] => /
+						[1] => /main
+					)
+
+				[module:protected] => 
+			)
+
+		[theme:protected] => Forge\Application\Theme Object
+			(
+				[name:protected] => heroic
+				[dir:protected] => /var/www/sites/devforge.io/web/themes/heroic
+				[url:protected] => http://www.devforge.io/themes/heroic
+				[layout:protected] => /var/www/sites/devforge.io/web/themes/heroic/layout.phtml
+			)
+
+		[url:protected] => /
+		[routeUrl:protected] => /
+		[params:protected] => 
+	)
