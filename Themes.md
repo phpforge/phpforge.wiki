@@ -8,7 +8,9 @@ The layout inherits the following:
 * $request - The current request which includes the route and module
 * $application - The full application (list of all modules, all routes)
 * $content - Current rendered view (the body)
-* $theme - Theme
+* $theme - Theme meta data
+* $headers - Array of string to be applied to the header
+* $footers - Array of string to be applied to the footer
 
 Please note the $request contains the current route
 
