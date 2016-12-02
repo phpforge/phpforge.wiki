@@ -88,3 +88,5 @@ class Main extends Forge\Application\Module {
   }
 }
 ```
+
+* Note: This will route requests to ``/help`` to route ``/main/help`` which is represented by ``\Main::helpGet()``
