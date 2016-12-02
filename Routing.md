@@ -38,7 +38,7 @@ Custom routes are mapped from a routes() method within a module class to an alre
 
 ### Custom routing example
 
-```
+```php
 class Main extends Forge\Application\Module {
   public function routes() {
     return array(
@@ -69,7 +69,7 @@ Menu's also include an ability to append a custom route to a default route, whic
 
 ### Menu routing example pointing /help to /main/help
 
-```
+```php
 class Main extends Forge\Application\Module {
 
   public function menus() {
