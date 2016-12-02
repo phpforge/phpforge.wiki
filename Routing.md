@@ -17,7 +17,8 @@ By default routing is built from module class structures and their action method
 
 ### Module example
 
-```class Main extends Forge\Application\Module {
+```
+class Main extends Forge\Application\Module {
   public function mainGet() {
 
   }
@@ -37,7 +38,8 @@ Custom routes are mapped from a routes() method within a module class to an alre
 
 ### Custom routing example
 
-```class Main extends Forge\Application\Module {
+```
+class Main extends Forge\Application\Module {
   public function routes() {
     return array(
       'get' => array(
@@ -67,7 +69,8 @@ Menu's also include an ability to append a custom route to a default route, whic
 
 ### Menu routing example pointing /help to /main/help
 
-```class Main extends Forge\Application\Module {
+```
+class Main extends Forge\Application\Module {
 
   public function menus() {
     $menu = new Menu('Menu', array(
