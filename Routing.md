@@ -21,7 +21,8 @@ By default routing is built from module class structures and their action method
   public function mainGet() {
 
   }
-}`
+}
+`
 
 Will match the following routes
 
