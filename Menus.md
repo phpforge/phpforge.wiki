@@ -17,7 +17,7 @@ The application framework will filter out menu items based off ACL rules prior t
 
 At the current point in time the theme itself has to iterate the menu hierarchy itself.
 
-Ultimately you can assign multiple menu structures, for example the default theme thats comes with the following
+Ultimately you can assign multiple menu structures, for example the default theme that comes with the following:
 
 ```phtml
 <ul class="nav navbar-nav ">
