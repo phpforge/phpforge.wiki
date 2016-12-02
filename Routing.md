@@ -17,7 +17,7 @@ By default routing is built from module class structures and their action method
 
 ### Module example
 
-```
+```php
 class Main extends Forge\Application\Module {
   public function mainGet() {
 
