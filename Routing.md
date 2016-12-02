@@ -17,11 +17,11 @@ By default routing is built from module class structures and their action method
 
 ### Module example
 
-```class Main extends Forge\Application\Module {
+``class Main extends Forge\Application\Module {
   public function mainGet() {
 
   }
-}```
+}``
 
 Will match the following routes
 
