@@ -8,7 +8,6 @@ This may seem like overkill, however reflection is also a key concept for event 
 
 Note: It's a requirement that all modules outside composers ./vendor contain an autoload_classmap.php, for composer based modules this can be built from ``composer dump-autoload -o``
 
-
 ## Default routing
 
 By default routing is built from module class structures and their action methods.
@@ -90,3 +89,31 @@ class Main extends Forge\Application\Module {
 ```
 
 * Note: This will route requests to ``/help`` to route ``/main/help`` which is represented by ``\Main::helpGet()``
+
+## Route Object
+
+
+* class is the module that represents the route
+* method is the action representing the route including the HTTP method
+* requestMethod is self explanatory 
+* urls is a list of all urls routes that will be directed to class->method
+* acls is a list of roles that are required to access this route
+
+```php
+Forge\Application\Route Object
+(
+  [class:protected] => Main
+  [method:protected] => loginGet
+  [requestMethod:protected] => GET
+  [urls:protected] => Array
+  (
+    [0] => /main/login
+    [1] => /login
+  )
+  [acls:protected] => Array
+  (
+    [0] => anonymous
+  )
+  [module:protected] => 
+)
+```
