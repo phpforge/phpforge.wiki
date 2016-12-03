@@ -4,7 +4,7 @@ Access controls are inherited from each individual module.
 
 ### Assigning roles to a user
 
-
+To accomplish this globally across all modules you can either use a base class or events
 
 ```php
 protected function __construct() {
