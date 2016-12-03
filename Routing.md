@@ -92,6 +92,9 @@ class Main extends Forge\Application\Module {
 
 ## Route Object
 
+When the application framework traverses all modules it generates a routing object against that module.
+
+The application framework then checks all routes looking for a match against the requested uri and http method.
 
 * class is the module that represents the route
 * method is the action representing the route including the HTTP method
