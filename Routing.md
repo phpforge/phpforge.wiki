@@ -96,6 +96,8 @@ When the application framework traverses all modules it generates a routing obje
 
 The application framework then checks all routes looking for a match against the requested uri and http method.
 
+URL's can contain regular expressions.
+
 * class is the module that represents the route
 * method is the action representing the route including the HTTP method
 * requestMethod is self explanatory 
